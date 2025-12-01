@@ -20,13 +20,16 @@ Ideal for HR, legal, finance, product operations, and compliance teams.
 | Deployment | AWS + Docker |
 
 ### 🏗 Architecture
+```
 FastAPI → Document Preprocessor → Embedding Engine → FAISS Vector DB
           ↓
 GPT/Claude for Summary + Q&A
           ↓
 AWS Deployment with Docker
+```
 
 ### 📂 Project Structure
+```
 document-intelligence-bot/
 ┣ app/
 ┃ ┣ routers/
@@ -37,6 +40,7 @@ document-intelligence-bot/
 ┣ Dockerfile
 ┣ requirements.txt
 ┗ README.md
+```
 
 
 ### 📌 API Endpoints
@@ -47,8 +51,10 @@ document-intelligence-bot/
 | GET | `/summary/` | Auto-generate document summary |
 
 ### 🚀 Deployment
+```
 docker build -t document-intelligence-bot .
 docker run -p 8000:8000 document-intelligence-bot
+```
 ---
 
 ### 🤝 Ideal Use Cases
